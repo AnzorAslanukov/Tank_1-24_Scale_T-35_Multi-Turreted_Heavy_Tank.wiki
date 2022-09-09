@@ -22,3 +22,5 @@
 </ul>
 
 <p>In my opinion, the tool with the most dramatic effect for me was the heat gun because I printed in matte army-green PLA which for some reason stringed a lot no matter what settings I've tweaked or tried to dry the filament. For some parts, especially the side sections that had a lot of embossed details, the stringing was extreme. One quick swing of the heat gun over the part eliminated over 90% of the stringing!</p>
+
+<h1 align="center"><b>WILL ADD MORE INSTRUCTIONAL INFORMATION LATER!</b></h1>
